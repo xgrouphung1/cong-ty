@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "title": "豚足のかどや | Legendary Pork Trotters in Namba, Osaka since 1950",
+    "description": "A 75-year-old izakaya in Namba, Osaka. Pork trotters simmered 2 hours with zero odor, free trotter broth, charcoal-grilled offal. 0 min from Namba Station."
+  },
+  "nav": {
+    "story": "Story",
+    "signature": "Signature",
+    "menu": "Menu",
+    "gallery": "The Room",
+    "visit": "Visit",
+    "orderNow": "Order"
+  },
+  "status": { "open": "Open now", "closed": "Closed now" },
+  "common": {
+    "directions": "Get directions",
+    "viewMenu": "See the menu",
+    "call": "Call us",
+    "orderDelivery": "Order delivery",
+    "scroll": "Scroll"
+  },
+  "hero": {
+    "location": "Namba · Osaka · since 1950",
+    "words": ["Legendary trotters", "Charcoal-grilled offal", "A true izakaya"],
+    "tagline": "Pork trotters simmered two hours with zero odor — the soul of Osaka's drinking culture for 75 years.",
+    "since": "Opened 1950 · Shinsekai, Osaka"
+  },
+  "stats": {
+    "yearsLabel": "Years in business",
+    "ratingLabel": "Average rating",
+    "servedLabel": "Trotters served daily",
+    "seatsLabel": "Seats"
+  },
+  "story": {
+    "kicker": "Our story",
+    "title": "75 years tending one pot of trotters",
+    "lead": "Opened in 1950 in the heart of Shinsekai, Kadoya is a living fragment of post-war Osaka drinking culture.",
+    "p1": "The owner still mans the pot out front as he did seven decades ago — each trotter chopped into four the moment you order.",
+    "p2": "Locals, travellers and food lovers all rub shoulders in a gloriously aged, noisy, honest Osaka room.",
+    "eraStamp": "昭和25年"
+  },
+  "signature": {
+    "kicker": "Signature",
+    "title": "The secret to odor-free trotters",
+    "sub": "No fancy marinade — just salted water, time, and the master's hands.",
+    "stepLabel": "Step",
+    "steps": [
+      { "t": "Simmered 2 hours in salt water", "d": "Trotters are simmered in salted water for two full hours to strip every trace of smell and keep the skin glossy." },
+      { "t": "Chopped into four to order", "d": "Only when you order does the master chop each one into four — always hot, always fresh." },
+      { "t": "Dipped in house miso", "d": "Crisp skin, tender meat, brought together by the shop's own miso sauce." }
+    ],
+    "giftTitle": "A free broth, only for trotter orders",
+    "giftDesc": "Simmered from the very trotter pot — reserved for those who order the signature dish. Never sold on its own.",
+    "giftBadge": "Free"
+  },
+  "menu": {
+    "kicker": "Menu",
+    "title": "What to eat at Kadoya",
+    "sub": "Wallet-friendly at ¥2,000–3,000 per person. Free-refill vegetables.",
+    "note": "* Prices taken from the shop's hand-written board (skewers: 3 per portion); subject to change.",
+    "best": "Best-seller",
+    "free": "Free",
+    "suggestions": "With photos",
+    "fullMenu": "Full menu",
+    "categories": { "trotters": "Trotters", "skewers": "Skewers (3 per portion)", "offal": "Offal", "drinks": "Drinks" },
+    "items": {
+      "tonsoku": { "name": "Pork trotters (豚足)", "desc": "The signature. Crisp skin, tender meat, miso dip." },
+      "tonsoku-large": { "name": "Trotters, large plate (大)", "desc": "A big plate to share with the table." },
+      "hiya-tonsoku": { "name": "Chilled trotters (冷豚足)" },
+      "free-broth": { "name": "Trotter broth", "desc": "Free with any trotter order. Simmered from the pot." },
+      "yasai-refill": { "name": "Side vegetables", "desc": "Cabbage & green onion, free refill." },
+      "yakitori": { "name": "Yakitori – chicken (焼鳥)" },
+      "seseri": { "name": "Chicken neck (セセリ)" },
+      "yakiniku": { "name": "Pork skewer (焼肉)", "desc": "Fragrant charcoal-grilled pork." },
+      "gyu-akami": { "name": "Lean beef (牛赤身)", "desc": "Tender lean beef, grilled just right." },
+      "nama-senmai": { "name": "Fresh senmai (生センマイ)", "desc": "Fresh honeycomb tripe, crunchy." },
+      "horumon-yaki": { "name": "Grilled offal (ホルモン)", "desc": "Charcoal-grilled offal, crisp and sweet." },
+      "senmai": { "name": "Grilled senmai (センマイ)" },
+      "kawa": { "name": "Pork skin (皮)" },
+      "tan": { "name": "Tongue (タン)" },
+      "kokoro": { "name": "Heart (ココロ)" },
+      "mame": { "name": "Kidney (マメ)" },
+      "harami": { "name": "Skirt (ハラミ)" },
+      "oo-beer": { "name": "Asahi large bottle (大びん)", "desc": "633ml large bottle, ice-cold Asahi Super Dry." },
+      "ko-beer": { "name": "Small beer (小ビール)" },
+      "mini-beer": { "name": "Mini beer (ミニビール)" },
+      "ikkyu-sake": { "name": "Sake, grade 1 (一級酒)" },
+      "nikyu-sake": { "name": "Sake, grade 2 (二級酒)" }
+    }
+  },
+  "kitchen": {
+    "kicker": "Behind the scenes",
+    "title": "The master and a pot of seven decades",
+    "p1": "The storefront is a stage: rising steam, the rhythm of knife on board, the scent of trotters drifting onto the Namba pavement.",
+    "p2": "No fancy menu, no ceremony — only a plain, stubborn devotion carried through every single opening day.",
+    "quote": "“Keep it good and honest, and the guests come back.”"
+  },
+  "gallery": {
+    "kicker": "The room",
+    "title": "A night at Kadoya",
+    "items": {
+      "g1": "Storefront of 豚足のかどや in Namba, Osaka",
+      "g2": "The red counter and steamer inside the shop",
+      "g3": "Hand-written price board on the shop wall",
+      "g4": "A plate of the signature boiled trotters",
+      "g5": "Charcoal-grilled skewers at the shop",
+      "g6": "A bowl of clear pork-trotter broth"
+    }
+  },
+  "rules": {
+    "kicker": "お店ルール",
+    "title": "The famous house rules",
+    "board": "House-rule board on the wall",
+    "items": [
+      "Order the signature trotters to unlock the special broth.",
+      "Shared tables, no reservations — just dive in like a local.",
+      "Eat, enjoy, make room — the humble izakaya way.",
+      "Veggies refill for free, so don't be shy to ask."
+    ]
+  },
+  "reviews": {
+    "kicker": "What guests say",
+    "title": "Loved across three generations",
+    "items": {
+      "r1": { "name": "Minh K.", "body": "Trotters so tender, zero smell. Humble, honest, pure Osaka." },
+      "r2": { "name": "Linh T.", "body": "Cheap, fast, incredible vibe. The free broth is a huge plus." },
+      "r3": { "name": "Yamada S.", "body": "Crowded and old — but that's exactly the charm that brings you back." },
+      "r4": { "name": "An N.", "body": "Still lively at midnight. Skewers and draft beer are the perfect combo." },
+      "r5": { "name": "Rio H.", "body": "The most authentic izakaya of my whole Osaka trip. Absolutely worth it!" }
+    }
+  },
+  "faq": {
+    "kicker": "Q & A",
+    "title": "Before you visit",
+    "items": [
+      { "q": "Do you accept cards?", "a": "Mostly cash; some wallets/cards may be accepted. Bringing yen in cash is the safest bet." },
+      { "q": "Is there an English menu?", "a": "There's a photo menu and staff used to foreign guests. This site is also available in three languages." },
+      { "q": "Do I need a reservation?", "a": "No — it's a 60-seat shop with shared seating. Expect a short wait at peak times." },
+      { "q": "Is it good for groups/families?", "a": "Yes, though the room is casual and packed. Large groups should avoid peak hours." }
+    ]
+  },
+  "visit": {
+    "kicker": "Visit us",
+    "title": "Just 0 min from Namba Station",
+    "infoTitle": "Shop info",
+    "addressLabel": "Address",
+    "address": "〒556-0011 1-4-45 Nanba-naka, Naniwa-ku, Osaka",
+    "hoursLabel": "Opening hours",
+    "hours": "11:00 – 22:00 (last order 21:30)",
+    "accessLabel": "Access",
+    "access": "0 min from Exit 31, Namba Station (Osaka Metro)",
+    "seatsLabel": "Seats",
+    "seats": "60 seats · No reservation needed"
+  },
+  "footer": {
+    "tagline": "Namba's legendary pork trotters — the same taste for 75 years.",
+    "hoursLabel": "Opening hours",
+    "hours": "Daily · 11:00 – 22:00",
+    "followLabel": "Follow",
+    "disclaimer": "This is a personal DEMO site for study purposes, not the shop's official page. Images are illustrative from public sources; info referenced from Google Maps / Hotpepper / Tripadvisor.",
+    "rights": "Not officially affiliated with the restaurant.",
+    "madeWith": "Built with Next.js"
+  },
+  "alt": {
+    "hero": "The shop's signature plate of boiled pork trotters",
+    "story": "The storefront of 豚足のかどや in Namba, Osaka",
+    "kitchen": "The red wooden counter and trotter steamer inside the shop",
+    "signature": "Close-up of boiled pork trotters"
+  }
+}

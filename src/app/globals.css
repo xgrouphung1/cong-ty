@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Noto Serif first (full Vietnamese/Latin diacritics), Shippori Mincho covers Japanese glyphs via per-glyph fallback */
+  --font-display: 'Noto Serif', 'Shippori Mincho', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Noto Sans', 'Noto Sans JP', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-charcoal text-washi font-sans;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: #b3252b;
+  color: #fff;
+}
+
+/* Slim warm scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0a09;
+}
+::-webkit-scrollbar-thumb {
+  background: #3a2a20;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b3252b;
+}
+
+@layer components {
+  .kicker {
+    @apply font-display text-gold tracking-romaji uppercase text-xs font-bold;
+  }
+  .sec-title {
+    @apply font-display font-extrabold leading-[1.1];
+    font-size: clamp(1.9rem, 4.6vw, 3.2rem);
+  }
+  .lead {
+    font-size: clamp(1.05rem, 2.4vw, 1.4rem);
+    @apply text-washi/90 leading-relaxed;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full font-semibold transition-all duration-200 active:scale-95;
+  }
+  .btn-primary {
+    @apply bg-lantern text-white px-7 py-3.5;
+    box-shadow: 0 12px 34px rgba(179, 37, 43, 0.45);
+  }
+  .btn-primary:hover {
+    box-shadow: 0 16px 44px rgba(179, 37, 43, 0.6);
+    transform: translateY(-2px);
+  }
+  .btn-ghost {
+    @apply border border-gold/25 text-washi px-7 py-3.5;
+  }
+  .btn-ghost:hover {
+    @apply bg-washi/10 border-gold/40;
+  }
+  .card {
+    @apply rounded-2xl border border-gold/15 bg-black/25;
+  }
+  .section {
+    @apply px-5 py-20 md:px-8 md:py-28;
+  }
+}
+
+@layer utilities {
+  .cine-overlay {
+    background: linear-gradient(180deg, rgba(13, 10, 9, 0.35) 0%, rgba(13, 10, 9, 0.72) 60%, rgba(22, 18, 16, 0.96) 100%);
+  }
+  .cine-overlay-soft {
+    background: linear-gradient(180deg, rgba(13, 10, 9, 0.15) 0%, rgba(13, 10, 9, 0.55) 100%);
+  }
+  .warm-glow {
+    background: radial-gradient(120% 90% at 50% 0%, rgba(179, 37, 43, 0.28), transparent 55%),
+      radial-gradient(90% 70% at 50% 120%, rgba(217, 154, 43, 0.16), transparent 60%);
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

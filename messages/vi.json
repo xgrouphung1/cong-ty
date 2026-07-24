@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "title": "豚足のかどや | Chân giò trứ danh Namba, Osaka từ 1950",
+    "description": "Quán izakaya 75 năm ở Namba, Osaka. Chân giò heo luộc 2 tiếng không mùi, nước súp tặng kèm, nội tạng nướng than. 0 phút từ ga Namba."
+  },
+  "nav": {
+    "story": "Câu chuyện",
+    "signature": "Món tủ",
+    "menu": "Thực đơn",
+    "gallery": "Không gian",
+    "visit": "Ghé quán",
+    "orderNow": "Đặt món"
+  },
+  "status": { "open": "Đang mở cửa", "closed": "Đã đóng cửa" },
+  "common": {
+    "directions": "Chỉ đường",
+    "viewMenu": "Xem thực đơn",
+    "call": "Gọi quán",
+    "orderDelivery": "Đặt giao hàng",
+    "scroll": "Cuộn xuống"
+  },
+  "hero": {
+    "location": "Namba · Osaka · từ 1950",
+    "words": ["Chân giò trứ danh", "Nội tạng nướng than", "Izakaya chính hiệu"],
+    "tagline": "Chân giò heo luộc 2 tiếng, không một chút mùi — linh hồn ẩm thực nhậu Osaka suốt 75 năm.",
+    "since": "Khai trương 1950 · Shinsekai, Osaka"
+  },
+  "stats": {
+    "yearsLabel": "Năm tuổi đời",
+    "ratingLabel": "Đánh giá trung bình",
+    "servedLabel": "Suất chân giò mỗi ngày",
+    "seatsLabel": "Chỗ ngồi"
+  },
+  "story": {
+    "kicker": "Câu chuyện",
+    "title": "75 năm giữ lửa một nồi chân giò",
+    "lead": "Khai trương năm 1950 giữa lòng Shinsekai, Kadoya là mảnh hồn còn sót lại của văn hóa nhậu Osaka thời hậu chiến.",
+    "p1": "Người chủ vẫn đứng canh nồi ngay mặt tiền như bảy thập kỷ trước — mỗi chiếc chân giò được chặt thành bốn khúc đúng lúc khách gọi.",
+    "p2": "Dân bản địa, khách phương xa, người mê ẩm thực… tất cả chen vai trong một không gian cũ kỹ, ồn ào và chân thật đúng chất Osaka.",
+    "eraStamp": "昭和25年"
+  },
+  "signature": {
+    "kicker": "Món tủ",
+    "title": "Bí quyết chiếc chân giò không mùi",
+    "sub": "Không tẩm ướp cầu kỳ — chỉ nước muối, thời gian và bàn tay người chủ.",
+    "stepLabel": "Bước",
+    "steps": [
+      { "t": "Luộc nước muối 2 tiếng", "d": "Chân giò ninh trong nước muối suốt hai tiếng để khử sạch mọi mùi hôi, giữ da căng bóng." },
+      { "t": "Chặt bốn khúc theo order", "d": "Chỉ khi khách gọi, người chủ mới chặt mỗi chiếc thành bốn — luôn nóng hổi, luôn tươi mới." },
+      { "t": "Chấm sốt miso nhà làm", "d": "Da giòn sần sật, thịt mềm đậm vị, quyện cùng sốt miso đặc trưng của quán." }
+    ],
+    "giftTitle": "Nước súp tặng riêng khách gọi chân giò",
+    "giftDesc": "Ninh từ chính nồi chân giò — chỉ dành cho ai gọi món tủ. Đặc quyền không bán rời.",
+    "giftBadge": "Miễn phí"
+  },
+  "menu": {
+    "kicker": "Thực đơn",
+    "title": "Ăn gì ở Kadoya",
+    "sub": "Bình dân chỉ 2.000–3.000 yên mỗi người. Rau ăn kèm refill thả ga.",
+    "note": "* Giá lấy từ bảng giá viết tay tại quán (串焼き 3 xiên/phần), có thể thay đổi.",
+    "best": "Best-seller",
+    "free": "Miễn phí",
+    "suggestions": "Gợi ý có hình",
+    "fullMenu": "Toàn bộ thực đơn",
+    "categories": { "trotters": "Chân giò", "skewers": "Xiên nướng (3 xiên/phần)", "offal": "Nội tạng", "drinks": "Đồ uống" },
+    "items": {
+      "tonsoku": { "name": "Chân giò luộc (豚足)", "desc": "Món tủ trứ danh. Da giòn, thịt mềm, chấm miso." },
+      "tonsoku-large": { "name": "Chân giò đĩa lớn (大)", "desc": "Phần lớn để cả nhóm cùng thưởng thức." },
+      "hiya-tonsoku": { "name": "Chân giò nguội (冷豚足)" },
+      "free-broth": { "name": "Nước súp chân giò", "desc": "Tặng kèm khi gọi chân giò. Ninh từ nồi chân giò." },
+      "yasai-refill": { "name": "Rau ăn kèm", "desc": "Bắp cải & hành lá, refill miễn phí." },
+      "yakitori": { "name": "Yakitori – gà (焼鳥)" },
+      "seseri": { "name": "Cổ gà (セセリ)" },
+      "yakiniku": { "name": "Xiên thịt heo (焼肉)", "desc": "Thịt heo nướng than thơm lừng." },
+      "gyu-akami": { "name": "Bò nạc (牛赤身)", "desc": "Nạc bò mềm, nướng vừa lửa." },
+      "nama-senmai": { "name": "Senmai tươi (生センマイ)", "desc": "Dạ tổ ong tươi, giòn sần sật." },
+      "horumon-yaki": { "name": "Nội tạng nướng (ホルモン)", "desc": "Lòng nướng than, giòn ngọt đúng điệu." },
+      "senmai": { "name": "Senmai nướng (センマイ)" },
+      "kawa": { "name": "Da heo (皮)" },
+      "tan": { "name": "Lưỡi (タン)" },
+      "kokoro": { "name": "Tim (ココロ)" },
+      "mame": { "name": "Cật (マメ)" },
+      "harami": { "name": "Nạc hoành (ハラミ)" },
+      "oo-beer": { "name": "Bia Asahi chai lớn (大びん)", "desc": "Chai lớn 633ml, Asahi Super Dry lạnh sảng khoái." },
+      "ko-beer": { "name": "Bia cỡ nhỏ (小ビール)" },
+      "mini-beer": { "name": "Bia mini (ミニビール)" },
+      "ikkyu-sake": { "name": "Sake hạng nhất (一級酒)" },
+      "nikyu-sake": { "name": "Sake hạng nhì (二級酒)" }
+    }
+  },
+  "kitchen": {
+    "kicker": "Hậu trường",
+    "title": "Người chủ và chiếc nồi bảy thập kỷ",
+    "p1": "Mặt tiền quán là cả một sân khấu: hơi nước nghi ngút, tiếng dao thớt, mùi chân giò thơm lan ra tận vỉa hè Namba.",
+    "p2": "Không menu hoa mỹ, không phục vụ kiểu cách — chỉ có sự tận tụy mộc mạc được truyền giữ qua từng ngày mở cửa.",
+    "quote": "“Cứ ngon và thật, khách sẽ quay lại.”"
+  },
+  "gallery": {
+    "kicker": "Không gian",
+    "title": "Một đêm ở Kadoya",
+    "items": {
+      "g1": "Mặt tiền quán 豚足のかどや ở Namba, Osaka",
+      "g2": "Quầy gỗ đỏ và tủ hấp bên trong quán",
+      "g3": "Bảng giá viết tay treo tường quán",
+      "g4": "Đĩa chân giò luộc trứ danh",
+      "g5": "Xiên nướng than tại quán",
+      "g6": "Bát nước súp chân giò trong veo"
+    }
+  },
+  "rules": {
+    "kicker": "お店ルール",
+    "title": "Luật quán độc đáo",
+    "board": "Bảng luật treo tường",
+    "items": [
+      "Gọi món tủ chân giò để được tặng nước súp đặc biệt.",
+      "Bàn ghép, không đặt trước — cứ tự nhiên như dân bản địa.",
+      "Ăn nhanh, nhường chỗ — nét văn hóa izakaya bình dân.",
+      "Rau ăn kèm refill miễn phí, đừng ngại gọi thêm."
+    ]
+  },
+  "reviews": {
+    "kicker": "Thực khách nói gì",
+    "title": "Được yêu suốt ba thế hệ",
+    "items": {
+      "r1": { "name": "Minh Khôi", "body": "Chân giò mềm tan, không hề có mùi. Đúng chất Osaka bình dân mà chân thật." },
+      "r2": { "name": "Thu Linh", "body": "Giá rẻ, phục vụ nhanh, không khí cực đã. Nước súp tặng kèm là điểm cộng lớn." },
+      "r3": { "name": "Yamada S.", "body": "Quán đông và cũ, nhưng đó chính là cái chất khiến người ta quay lại." },
+      "r4": { "name": "An Nguyễn", "body": "Ghé lúc nửa đêm vẫn đông vui. Xiên nướng và bia hơi là combo chuẩn bài." },
+      "r5": { "name": "Rio H.", "body": "Trải nghiệm izakaya authentic nhất chuyến đi Osaka của tôi. Rất đáng thử!" }
+    }
+  },
+  "faq": {
+    "kicker": "Hỏi & Đáp",
+    "title": "Trước khi bạn ghé",
+    "items": [
+      { "q": "Quán có nhận thẻ không?", "a": "Chủ yếu tiền mặt; một số ví/thẻ có thể được chấp nhận. Nên mang theo tiền mặt (yên) cho chắc." },
+      { "q": "Có menu tiếng Anh không?", "a": "Có menu hình ảnh và nhân viên quen phục vụ khách nước ngoài. Website này cũng có 3 ngôn ngữ." },
+      { "q": "Có cần đặt bàn trước không?", "a": "Không cần — quán 60 chỗ, khách vào bàn ghép tự nhiên. Giờ cao điểm có thể phải chờ nhẹ." },
+      { "q": "Có phù hợp cho nhóm/gia đình không?", "a": "Có, nhưng không gian bình dân và đông đúc. Nhóm lớn nên tránh giờ cao điểm." }
+    ]
+  },
+  "visit": {
+    "kicker": "Ghé quán",
+    "title": "Chỉ 0 phút từ ga Namba",
+    "infoTitle": "Thông tin quán",
+    "addressLabel": "Địa chỉ",
+    "address": "〒556-0011 大阪府大阪市浪速区難波中1-4-45",
+    "hoursLabel": "Giờ mở cửa",
+    "hours": "11:00 – 22:00 (last order 21:30)",
+    "accessLabel": "Di chuyển",
+    "access": "0 phút từ lối ra 31, ga Namba (Osaka Metro)",
+    "seatsLabel": "Chỗ ngồi",
+    "seats": "60 chỗ · Không cần đặt bàn"
+  },
+  "footer": {
+    "tagline": "Chân giò trứ danh Namba, Osaka — giữ nguyên hương vị suốt 75 năm.",
+    "hoursLabel": "Giờ mở cửa",
+    "hours": "Hằng ngày · 11:00 – 22:00",
+    "followLabel": "Theo dõi",
+    "disclaimer": "Đây là website DEMO cá nhân cho mục đích học tập, không phải trang chính thức của quán. Hình ảnh minh họa từ nguồn công khai, thông tin tham khảo từ Google Maps / Hotpepper / Tripadvisor.",
+    "rights": "Không liên kết chính thức với nhà hàng.",
+    "madeWith": "Dựng bằng Next.js"
+  },
+  "alt": {
+    "hero": "Đĩa chân giò heo luộc trứ danh của quán",
+    "story": "Mặt tiền quán 豚足のかどや ở Namba, Osaka",
+    "kitchen": "Quầy gỗ đỏ và tủ hấp chân giò bên trong quán",
+    "signature": "Cận cảnh chân giò heo luộc"
+  }
+}
