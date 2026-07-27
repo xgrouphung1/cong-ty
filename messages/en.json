@@ -9,9 +9,14 @@
     "menu": "Menu",
     "gallery": "The Room",
     "visit": "Visit",
-    "orderNow": "Order"
+    "orderNow": "Order",
+    "account": "Account",
+    "admin": "Administrator"
   },
-  "status": { "open": "Open now", "closed": "Closed now" },
+  "status": {
+    "open": "Open now",
+    "closed": "Closed now"
+  },
   "common": {
     "directions": "Get directions",
     "viewMenu": "See the menu",
@@ -21,7 +26,11 @@
   },
   "hero": {
     "location": "Namba · Osaka · since 1950",
-    "words": ["Legendary trotters", "Charcoal-grilled offal", "A true izakaya"],
+    "words": [
+      "Legendary trotters",
+      "Charcoal-grilled offal",
+      "A true izakaya"
+    ],
     "tagline": "Pork trotters simmered two hours with zero odor — the soul of Osaka's drinking culture for 75 years.",
     "since": "Opened 1950 · Shinsekai, Osaka"
   },
@@ -45,9 +54,18 @@
     "sub": "No fancy marinade — just salted water, time, and the master's hands.",
     "stepLabel": "Step",
     "steps": [
-      { "t": "Simmered 2 hours in salt water", "d": "Trotters are simmered in salted water for two full hours to strip every trace of smell and keep the skin glossy." },
-      { "t": "Chopped into four to order", "d": "Only when you order does the master chop each one into four — always hot, always fresh." },
-      { "t": "Dipped in house miso", "d": "Crisp skin, tender meat, brought together by the shop's own miso sauce." }
+      {
+        "t": "Simmered 2 hours in salt water",
+        "d": "Trotters are simmered in salted water for two full hours to strip every trace of smell and keep the skin glossy."
+      },
+      {
+        "t": "Chopped into four to order",
+        "d": "Only when you order does the master chop each one into four — always hot, always fresh."
+      },
+      {
+        "t": "Dipped in house miso",
+        "d": "Crisp skin, tender meat, brought together by the shop's own miso sauce."
+      }
     ],
     "giftTitle": "A free broth, only for trotter orders",
     "giftDesc": "Simmered from the very trotter pot — reserved for those who order the signature dish. Never sold on its own.",
@@ -62,30 +80,88 @@
     "free": "Free",
     "suggestions": "With photos",
     "fullMenu": "Full menu",
-    "categories": { "trotters": "Trotters", "skewers": "Skewers (3 per portion)", "offal": "Offal", "drinks": "Drinks" },
+    "categories": {
+      "trotters": "Trotters",
+      "skewers": "Skewers (3 per portion)",
+      "offal": "Offal",
+      "drinks": "Drinks"
+    },
     "items": {
-      "tonsoku": { "name": "Pork trotters (豚足)", "desc": "The signature. Crisp skin, tender meat, miso dip." },
-      "tonsoku-large": { "name": "Trotters, large plate (大)", "desc": "A big plate to share with the table." },
-      "hiya-tonsoku": { "name": "Chilled trotters (冷豚足)" },
-      "free-broth": { "name": "Trotter broth", "desc": "Free with any trotter order. Simmered from the pot." },
-      "yasai-refill": { "name": "Side vegetables", "desc": "Cabbage & green onion, free refill." },
-      "yakitori": { "name": "Yakitori – chicken (焼鳥)" },
-      "seseri": { "name": "Chicken neck (セセリ)" },
-      "yakiniku": { "name": "Pork skewer (焼肉)", "desc": "Fragrant charcoal-grilled pork." },
-      "gyu-akami": { "name": "Lean beef (牛赤身)", "desc": "Tender lean beef, grilled just right." },
-      "nama-senmai": { "name": "Fresh senmai (生センマイ)", "desc": "Fresh honeycomb tripe, crunchy." },
-      "horumon-yaki": { "name": "Grilled offal (ホルモン)", "desc": "Charcoal-grilled offal, crisp and sweet." },
-      "senmai": { "name": "Grilled senmai (センマイ)" },
-      "kawa": { "name": "Pork skin (皮)" },
-      "tan": { "name": "Tongue (タン)" },
-      "kokoro": { "name": "Heart (ココロ)" },
-      "mame": { "name": "Kidney (マメ)" },
-      "harami": { "name": "Skirt (ハラミ)" },
-      "oo-beer": { "name": "Asahi large bottle (大びん)", "desc": "633ml large bottle, ice-cold Asahi Super Dry." },
-      "ko-beer": { "name": "Small beer (小ビール)" },
-      "mini-beer": { "name": "Mini beer (ミニビール)" },
-      "ikkyu-sake": { "name": "Sake, grade 1 (一級酒)" },
-      "nikyu-sake": { "name": "Sake, grade 2 (二級酒)" }
+      "tonsoku": {
+        "name": "Pork trotters (豚足)",
+        "desc": "The signature. Crisp skin, tender meat, miso dip."
+      },
+      "tonsoku-large": {
+        "name": "Trotters, large plate (大)",
+        "desc": "A big plate to share with the table."
+      },
+      "hiya-tonsoku": {
+        "name": "Chilled trotters (冷豚足)"
+      },
+      "free-broth": {
+        "name": "Trotter broth",
+        "desc": "Free with any trotter order. Simmered from the pot."
+      },
+      "yasai-refill": {
+        "name": "Side vegetables",
+        "desc": "Cabbage & green onion, free refill."
+      },
+      "yakitori": {
+        "name": "Yakitori – chicken (焼鳥)"
+      },
+      "seseri": {
+        "name": "Chicken neck (セセリ)"
+      },
+      "yakiniku": {
+        "name": "Pork skewer (焼肉)",
+        "desc": "Fragrant charcoal-grilled pork."
+      },
+      "gyu-akami": {
+        "name": "Lean beef (牛赤身)",
+        "desc": "Tender lean beef, grilled just right."
+      },
+      "nama-senmai": {
+        "name": "Fresh senmai (生センマイ)",
+        "desc": "Fresh honeycomb tripe, crunchy."
+      },
+      "horumon-yaki": {
+        "name": "Grilled offal (ホルモン)",
+        "desc": "Charcoal-grilled offal, crisp and sweet."
+      },
+      "senmai": {
+        "name": "Grilled senmai (センマイ)"
+      },
+      "kawa": {
+        "name": "Pork skin (皮)"
+      },
+      "tan": {
+        "name": "Tongue (タン)"
+      },
+      "kokoro": {
+        "name": "Heart (ココロ)"
+      },
+      "mame": {
+        "name": "Kidney (マメ)"
+      },
+      "harami": {
+        "name": "Skirt (ハラミ)"
+      },
+      "oo-beer": {
+        "name": "Asahi large bottle (大びん)",
+        "desc": "633ml large bottle, ice-cold Asahi Super Dry."
+      },
+      "ko-beer": {
+        "name": "Small beer (小ビール)"
+      },
+      "mini-beer": {
+        "name": "Mini beer (ミニビール)"
+      },
+      "ikkyu-sake": {
+        "name": "Sake, grade 1 (一級酒)"
+      },
+      "nikyu-sake": {
+        "name": "Sake, grade 2 (二級酒)"
+      }
     }
   },
   "kitchen": {
@@ -122,21 +198,48 @@
     "kicker": "What guests say",
     "title": "Loved across three generations",
     "items": {
-      "r1": { "name": "Minh K.", "body": "Trotters so tender, zero smell. Humble, honest, pure Osaka." },
-      "r2": { "name": "Linh T.", "body": "Cheap, fast, incredible vibe. The free broth is a huge plus." },
-      "r3": { "name": "Yamada S.", "body": "Crowded and old — but that's exactly the charm that brings you back." },
-      "r4": { "name": "An N.", "body": "Still lively at midnight. Skewers and draft beer are the perfect combo." },
-      "r5": { "name": "Rio H.", "body": "The most authentic izakaya of my whole Osaka trip. Absolutely worth it!" }
+      "r1": {
+        "name": "Minh K.",
+        "body": "Trotters so tender, zero smell. Humble, honest, pure Osaka."
+      },
+      "r2": {
+        "name": "Linh T.",
+        "body": "Cheap, fast, incredible vibe. The free broth is a huge plus."
+      },
+      "r3": {
+        "name": "Yamada S.",
+        "body": "Crowded and old — but that's exactly the charm that brings you back."
+      },
+      "r4": {
+        "name": "An N.",
+        "body": "Still lively at midnight. Skewers and draft beer are the perfect combo."
+      },
+      "r5": {
+        "name": "Rio H.",
+        "body": "The most authentic izakaya of my whole Osaka trip. Absolutely worth it!"
+      }
     }
   },
   "faq": {
     "kicker": "Q & A",
     "title": "Before you visit",
     "items": [
-      { "q": "Do you accept cards?", "a": "Mostly cash; some wallets/cards may be accepted. Bringing yen in cash is the safest bet." },
-      { "q": "Is there an English menu?", "a": "There's a photo menu and staff used to foreign guests. This site is also available in three languages." },
-      { "q": "Do I need a reservation?", "a": "No — it's a 60-seat shop with shared seating. Expect a short wait at peak times." },
-      { "q": "Is it good for groups/families?", "a": "Yes, though the room is casual and packed. Large groups should avoid peak hours." }
+      {
+        "q": "Do you accept cards?",
+        "a": "Mostly cash; some wallets/cards may be accepted. Bringing yen in cash is the safest bet."
+      },
+      {
+        "q": "Is there an English menu?",
+        "a": "There's a photo menu and staff used to foreign guests. This site is also available in three languages."
+      },
+      {
+        "q": "Do I need a reservation?",
+        "a": "No — it's a 60-seat shop with shared seating. Expect a short wait at peak times."
+      },
+      {
+        "q": "Is it good for groups/families?",
+        "a": "Yes, though the room is casual and packed. Large groups should avoid peak hours."
+      }
     ]
   },
   "visit": {

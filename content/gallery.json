@@ -1,0 +1,29 @@
+[
+  {
+    "id": "g1",
+    "src": "/img/story.jpg",
+    "tall": true
+  },
+  {
+    "id": "g2",
+    "src": "/img/kitchen.jpg"
+  },
+  {
+    "id": "g3",
+    "src": "/img/g1.jpg",
+    "tall": true
+  },
+  {
+    "id": "g4",
+    "src": "/img/trotter.jpg"
+  },
+  {
+    "id": "g5",
+    "src": "/img/skewers.jpg"
+  },
+  {
+    "id": "g6",
+    "src": "/img/broth.jpg",
+    "tall": true
+  }
+]

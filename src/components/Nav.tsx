@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { SITE } from '@/data/site';
 import LanguageSwitcher from './LanguageSwitcher';
+import AccountMenu from './AccountMenu';
 import OpenStatus from './OpenStatus';
 
 export default function Nav() {
@@ -66,6 +67,7 @@ export default function Nav() {
             {t('orderNow')}
           </a>
           <LanguageSwitcher />
+          <AccountMenu />
         </div>
       </div>
     </header>

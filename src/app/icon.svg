@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Favicon 豚足のかどや — hanko-seal mark matching the nav logo -->
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8b74e"/>
+      <stop offset="1" stop-color="#b3252b"/>
+    </linearGradient>
+  </defs>
+  <!-- outer dark ring so the mark stays crisp on light or dark tabs -->
+  <circle cx="32" cy="32" r="31" fill="#161210"/>
+  <circle cx="32" cy="32" r="28.5" fill="url(#g)"/>
+  <!-- thin washi inner ring, like a seal border -->
+  <circle cx="32" cy="32" r="24.5" fill="none" stroke="#f4ead6" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="32" y="33.5"
+        font-family="'Yu Mincho','Hiragino Mincho ProN','Noto Serif JP','Noto Serif CJK JP','MS PMincho',serif"
+        font-size="34" font-weight="700" fill="#161210"
+        text-anchor="middle" dominant-baseline="central">豚</text>
+</svg>
